@@ -1,0 +1,66 @@
+/* Projects Section */
+.projects {
+    width: 100%;
+    height: 100vh;
+    /* Full screen */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* Center vertically */
+    align-items: center;
+    /* Center horizontally */
+    text-align: center;
+    padding: 40px;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    /* Matching gradient */
+    color: #f8fafc;
+}
+
+.projects h2 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: #38bdf8;
+    /* Accent color */
+}
+
+/* Cards Container */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    width: 100%;
+    max-width: 1000px;
+}
+
+/* Individual Card */
+.card {
+    background: #1e293b;
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    background: #334155;
+}
+
+.card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+    color: #facc15;
+    /* Gold title */
+}
+
+.card p {
+    font-size: 1rem;
+    margin-bottom: 12px;
+    color: #e2e8f0;
+}
+
+.card span {
+    font-size: 0.9rem;
+    font-style: italic;
+    color: #94a3b8;
+}

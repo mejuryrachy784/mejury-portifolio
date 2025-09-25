@@ -1,0 +1,51 @@
+/* Skills Section */
+.skills {
+    width: 100%;
+    height: 100vh;
+    /* Full screen */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* Center vertically */
+    align-items: center;
+    /* Center horizontally */
+    text-align: center;
+    padding: 40px;
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+    /* Matching gradient */
+    color: #f8fafc;
+}
+
+.skills h2 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: #38bdf8;
+    /* Accent color */
+}
+
+/* Skills List */
+.skills ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    max-width: 800px;
+}
+
+.skills li {
+    background: #1e293b;
+    padding: 15px 20px;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.skills li:hover {
+    transform: translateY(-5px);
+    background: #334155;
+    color: #facc15;
+    /* Highlight on hover */
+}
